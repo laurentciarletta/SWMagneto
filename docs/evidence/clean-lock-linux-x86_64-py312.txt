@@ -1,0 +1,9 @@
+2026-12-27 — independent fresh virtual environment
+Python 3.12.16; Linux x86_64
+Install: python -m pip install -r requirements.lock.txt
+Result: dependency installation completed successfully (exit 0).
+python -m pip check
+No broken requirements found.
+python -m pytest -q tests/test_consolidation.py tests/test_shared_memory.py
+......................................                                   [100%]
+38 passed in 4.32s

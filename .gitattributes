@@ -1,0 +1,3 @@
+# The historical blob hashes must be identical across platform checkouts.
+*.ipynb -text
+/environment.yml -text
